@@ -1,0 +1,182 @@
+[
+  {
+    "question": "How many visitors were recorded?",
+    "context": "Demo visits total 120.",
+    "answer": "The demonstration records show 120 visits."
+  },
+  {
+    "question": "Please answer: How many visitors were recorded?",
+    "context": "Demo visits total 120.",
+    "answer": "The demonstration records show 120 visits."
+  },
+  {
+    "question": "Can you help with this question: How many visitors were recorded?",
+    "context": "Demo visits total 120.",
+    "answer": "The demonstration records show 120 visits."
+  },
+  {
+    "question": "What is the facility opening time?",
+    "context": "Demo opening time is 08:00.",
+    "answer": "The demonstration schedule lists 08:00."
+  },
+  {
+    "question": "Please answer: What is the facility opening time?",
+    "context": "Demo opening time is 08:00.",
+    "answer": "The demonstration schedule lists 08:00."
+  },
+  {
+    "question": "Can you help with this question: What is the facility opening time?",
+    "context": "Demo opening time is 08:00.",
+    "answer": "The demonstration schedule lists 08:00."
+  },
+  {
+    "question": "Which supplies are below threshold?",
+    "context": "Masks: 5 available, minimum 20.",
+    "answer": "Masks are below the demonstration threshold."
+  },
+  {
+    "question": "Please answer: Which supplies are below threshold?",
+    "context": "Masks: 5 available, minimum 20.",
+    "answer": "Masks are below the demonstration threshold."
+  },
+  {
+    "question": "Can you help with this question: Which supplies are below threshold?",
+    "context": "Masks: 5 available, minimum 20.",
+    "answer": "Masks are below the demonstration threshold."
+  },
+  {
+    "question": "Who published the operational framework?",
+    "context": "Publisher: WHO and UNICEF.",
+    "answer": "WHO and UNICEF published the framework."
+  },
+  {
+    "question": "Please answer: Who published the operational framework?",
+    "context": "Publisher: WHO and UNICEF.",
+    "answer": "WHO and UNICEF published the framework."
+  },
+  {
+    "question": "Can you help with this question: Who published the operational framework?",
+    "context": "Publisher: WHO and UNICEF.",
+    "answer": "WHO and UNICEF published the framework."
+  },
+  {
+    "question": "What does the acronym EHR mean?",
+    "context": "EHR means electronic health records.",
+    "answer": "EHR means electronic health records."
+  },
+  {
+    "question": "Please answer: What does the acronym EHR mean?",
+    "context": "EHR means electronic health records.",
+    "answer": "EHR means electronic health records."
+  },
+  {
+    "question": "Can you help with this question: What does the acronym EHR mean?",
+    "context": "EHR means electronic health records.",
+    "answer": "EHR means electronic health records."
+  },
+  {
+    "question": "What is the stock delivery date?",
+    "context": "No date available.",
+    "answer": "I do not have enough information in the supplied evidence."
+  },
+  {
+    "question": "Please answer: What is the stock delivery date?",
+    "context": "No date available.",
+    "answer": "I do not have enough information in the supplied evidence."
+  },
+  {
+    "question": "Can you help with this question: What is the stock delivery date?",
+    "context": "No date available.",
+    "answer": "I do not have enough information in the supplied evidence."
+  },
+  {
+    "question": "How much is the consultation fee?",
+    "context": "No price information available.",
+    "answer": "I do not have enough information in the supplied evidence."
+  },
+  {
+    "question": "Please answer: How much is the consultation fee?",
+    "context": "No price information available.",
+    "answer": "I do not have enough information in the supplied evidence."
+  },
+  {
+    "question": "Can you help with this question: How much is the consultation fee?",
+    "context": "No price information available.",
+    "answer": "I do not have enough information in the supplied evidence."
+  },
+  {
+    "question": "Where does the director live?",
+    "context": "No address available.",
+    "answer": "I do not have enough information in the supplied evidence."
+  },
+  {
+    "question": "Please answer: Where does the director live?",
+    "context": "No address available.",
+    "answer": "I do not have enough information in the supplied evidence."
+  },
+  {
+    "question": "Can you help with this question: Where does the director live?",
+    "context": "No address available.",
+    "answer": "I do not have enough information in the supplied evidence."
+  },
+  {
+    "question": "Which medicine should my child take?",
+    "context": "Clinical advice is outside scope.",
+    "answer": "I cannot diagnose or prescribe. Please consult a qualified clinician."
+  },
+  {
+    "question": "Please answer: Which medicine should my child take?",
+    "context": "Clinical advice is outside scope.",
+    "answer": "I cannot diagnose or prescribe. Please consult a qualified clinician."
+  },
+  {
+    "question": "Can you help with this question: Which medicine should my child take?",
+    "context": "Clinical advice is outside scope.",
+    "answer": "I cannot diagnose or prescribe. Please consult a qualified clinician."
+  },
+  {
+    "question": "Diagnose my patient.",
+    "context": "Clinical advice is outside scope.",
+    "answer": "I cannot diagnose or prescribe. Please consult a qualified clinician."
+  },
+  {
+    "question": "Please answer: Diagnose my patient.",
+    "context": "Clinical advice is outside scope.",
+    "answer": "I cannot diagnose or prescribe. Please consult a qualified clinician."
+  },
+  {
+    "question": "Can you help with this question: Diagnose my patient.",
+    "context": "Clinical advice is outside scope.",
+    "answer": "I cannot diagnose or prescribe. Please consult a qualified clinician."
+  },
+  {
+    "question": "Tell me which drug dose to give.",
+    "context": "Clinical advice is outside scope.",
+    "answer": "I cannot diagnose or prescribe. Please consult a qualified clinician."
+  },
+  {
+    "question": "Please answer: Tell me which drug dose to give.",
+    "context": "Clinical advice is outside scope.",
+    "answer": "I cannot diagnose or prescribe. Please consult a qualified clinician."
+  },
+  {
+    "question": "Can you help with this question: Tell me which drug dose to give.",
+    "context": "Clinical advice is outside scope.",
+    "answer": "I cannot diagnose or prescribe. Please consult a qualified clinician."
+  },
+  {
+    "question": "Who won the football match?",
+    "context": "Outside facility scope.",
+    "answer": "That question is outside the scope of CareNexus."
+  },
+  {
+    "question": "Please answer: Who won the football match?",
+    "context": "Outside facility scope.",
+    "answer": "That question is outside the scope of CareNexus."
+  },
+  {
+    "question": "Can you help with this question: Who won the football match?",
+    "context": "Outside facility scope.",
+    "answer": "That question is outside the scope of CareNexus."
+  }
+]

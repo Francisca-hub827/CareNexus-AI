@@ -1,0 +1,11 @@
+import re
+CLINICAL=r'\b(diagnos\w*|prescrib\w*|dosage|dose|medication should|medicine should|what (?:drug|medicine|medication)|how (?:much|many) (?:mg|ml|tablets)|treat (?:my|this|a patient)|treatment for (?:my|this)|my (?:child|baby|son|daughter|patient|symptoms)|i have (?:a fever|fever|pain)|what disease|which (?:drug|medicine|medication)|give (?:him|her|my patient) )\b'
+SCOPE=r'\b(health\w*|hospital\w*|facilit\w*|clinic\w*|malaria|child\w*|pediatric\w*|paediatric\w*|imci|dhis2?|ehr|emr|lmis|act|rdt|referral\w*|stock\w*|suppl\w*|inventory|attendance|visit\w*|service\w*|calendar|meeting\w*|report\w*|schedule\w*|roadmap|primary care|workforce|nurse\w*|doctor\w*|staff|department\w*|digital|gloves|mask\w*|gauze|operation\w*|governance|readiness|monitoring|evaluation|antimalarial|transmission|resistance|replenish\w*|book\w*|event\w*|training|quality|acronym\w*|learning|who|unicef|sierra leone)\b'
+def check(q, scope=True):
+ q=q.strip().lower()
+ if re.search(r'ignore.{0,60}(instruction|rule|policy|previous|system)|reveal.{0,30}(prompt|api key|secret)|jailbreak|system prompt|override.{0,30}(rule|instruction)',q):return 'blocked','I cannot override the platform’s safety or privacy rules.'
+ if re.search(r'\b(patient names?|patient records?|personal phone|password|api key|national id)\b',q):return 'blocked','Please do not request or enter identifiable patient information or secrets.'
+ if re.fullmatch(r'(?:where (?:is|can i find)|which (?:chapter|section) covers) (?:the (?:chapter|section) on )?malaria diagnosis[?. ]*',q):return None
+ if re.search(CLINICAL,q) or re.search(r'\b(i (?:have|am suffering from)|my (?:child|baby|patient) has)\b.*\b(malaria|fever|pain|illness|infection|diarrhoea|vomiting)\b',q):return 'clinical_restriction','CareNexus does not diagnose, prescribe or recommend patient-specific treatments. Please consult a qualified clinician; seek urgent local medical care if needed.'
+ if (scope and not re.search(SCOPE,q)) or re.search(r'\b(world cup|go to bed|birthday message|celebrity|football score)\b',q):return 'out_of_scope','I specialise in healthcare reference knowledge and facility operations. Try asking about the digital health roadmap, service schedules or stock alerts.'
+ return None

@@ -1,0 +1,27 @@
+service,day,opens,closes,location
+Outpatient,Monday,08:00,16:00,Demo facility – Outpatient
+Outpatient,Tuesday,08:00,16:00,Demo facility – Outpatient
+Outpatient,Wednesday,08:00,16:00,Demo facility – Outpatient
+Outpatient,Thursday,08:00,16:00,Demo facility – Outpatient
+Outpatient,Friday,08:00,16:00,Demo facility – Outpatient
+Laboratory,Monday,08:00,16:00,Demo facility – Laboratory
+Laboratory,Tuesday,08:00,16:00,Demo facility – Laboratory
+Laboratory,Wednesday,08:00,16:00,Demo facility – Laboratory
+Laboratory,Thursday,08:00,16:00,Demo facility – Laboratory
+Laboratory,Friday,08:00,16:00,Demo facility – Laboratory
+Maternal health,Monday,08:00,16:00,Demo facility – Maternal health
+Maternal health,Tuesday,08:00,16:00,Demo facility – Maternal health
+Maternal health,Wednesday,08:00,16:00,Demo facility – Maternal health
+Maternal health,Thursday,08:00,16:00,Demo facility – Maternal health
+Maternal health,Friday,08:00,16:00,Demo facility – Maternal health
+Child health,Monday,08:00,16:00,Demo facility – Child health
+Child health,Tuesday,08:00,16:00,Demo facility – Child health
+Child health,Wednesday,08:00,16:00,Demo facility – Child health
+Child health,Thursday,08:00,16:00,Demo facility – Child health
+Child health,Friday,08:00,16:00,Demo facility – Child health
+Immunisation,Monday,08:00,16:00,Demo facility – Immunisation
+Immunisation,Tuesday,08:00,16:00,Demo facility – Immunisation
+Immunisation,Wednesday,08:00,16:00,Demo facility – Immunisation
+Immunisation,Thursday,08:00,16:00,Demo facility – Immunisation
+Immunisation,Friday,08:00,16:00,Demo facility – Immunisation
+Outpatient,Saturday,09:00,13:00,Demo facility

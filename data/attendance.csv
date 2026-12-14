@@ -1,0 +1,196 @@
+date,department,visits
+2026-11-01,Outpatient,29
+2026-11-01,Laboratory,41
+2026-11-01,Maternal health,14
+2026-11-01,Child health,14
+2026-11-01,Immunisation,14
+2026-11-02,Outpatient,40
+2026-11-02,Laboratory,27
+2026-11-02,Maternal health,8
+2026-11-02,Child health,33
+2026-11-02,Immunisation,6
+2026-11-03,Outpatient,31
+2026-11-03,Laboratory,22
+2026-11-03,Maternal health,24
+2026-11-03,Child health,20
+2026-11-03,Immunisation,6
+2026-11-04,Outpatient,58
+2026-11-04,Laboratory,34
+2026-11-04,Maternal health,23
+2026-11-04,Child health,21
+2026-11-04,Immunisation,5
+2026-11-05,Outpatient,59
+2026-11-05,Laboratory,36
+2026-11-05,Maternal health,12
+2026-11-05,Child health,26
+2026-11-05,Immunisation,5
+2026-11-06,Outpatient,56
+2026-11-06,Laboratory,35
+2026-11-06,Maternal health,14
+2026-11-06,Child health,19
+2026-11-06,Immunisation,11
+2026-11-07,Outpatient,53
+2026-11-07,Laboratory,14
+2026-11-07,Maternal health,18
+2026-11-07,Child health,13
+2026-11-07,Immunisation,6
+2026-11-08,Outpatient,58
+2026-11-08,Laboratory,15
+2026-11-08,Maternal health,13
+2026-11-08,Child health,24
+2026-11-08,Immunisation,5
+2026-11-09,Outpatient,52
+2026-11-09,Laboratory,13
+2026-11-09,Maternal health,9
+2026-11-09,Child health,27
+2026-11-09,Immunisation,16
+2026-11-10,Outpatient,39
+2026-11-10,Laboratory,17
+2026-11-10,Maternal health,22
+2026-11-10,Child health,19
+2026-11-10,Immunisation,20
+2026-11-11,Outpatient,35
+2026-11-11,Laboratory,29
+2026-11-11,Maternal health,17
+2026-11-11,Child health,28
+2026-11-11,Immunisation,7
+2026-11-12,Outpatient,27
+2026-11-12,Laboratory,30
+2026-11-12,Maternal health,17
+2026-11-12,Child health,17
+2026-11-12,Immunisation,14
+2026-11-13,Outpatient,46
+2026-11-13,Laboratory,14
+2026-11-13,Maternal health,15
+2026-11-13,Child health,31
+2026-11-13,Immunisation,17
+2026-11-14,Outpatient,43
+2026-11-14,Laboratory,25
+2026-11-14,Maternal health,10
+2026-11-14,Child health,35
+2026-11-14,Immunisation,20
+2026-11-15,Outpatient,25
+2026-11-15,Laboratory,38
+2026-11-15,Maternal health,13
+2026-11-15,Child health,24
+2026-11-15,Immunisation,10
+2026-11-16,Outpatient,30
+2026-11-16,Laboratory,39
+2026-11-16,Maternal health,9
+2026-11-16,Child health,14
+2026-11-16,Immunisation,13
+2026-11-17,Outpatient,28
+2026-11-17,Laboratory,29
+2026-11-17,Maternal health,17
+2026-11-17,Child health,14
+2026-11-17,Immunisation,17
+2026-11-18,Outpatient,28
+2026-11-18,Laboratory,18
+2026-11-18,Maternal health,9
+2026-11-18,Child health,25
+2026-11-18,Immunisation,5
+2026-11-19,Outpatient,57
+2026-11-19,Laboratory,42
+2026-11-19,Maternal health,24
+2026-11-19,Child health,32
+2026-11-19,Immunisation,15
+2026-11-20,Outpatient,48
+2026-11-20,Laboratory,27
+2026-11-20,Maternal health,23
+2026-11-20,Child health,17
+2026-11-20,Immunisation,15
+2026-11-21,Outpatient,58
+2026-11-21,Laboratory,30
+2026-11-21,Maternal health,24
+2026-11-21,Child health,17
+2026-11-21,Immunisation,12
+2026-11-22,Outpatient,49
+2026-11-22,Laboratory,24
+2026-11-22,Maternal health,19
+2026-11-22,Child health,16
+2026-11-22,Immunisation,9
+2026-11-23,Outpatient,63
+2026-11-23,Laboratory,33
+2026-11-23,Maternal health,19
+2026-11-23,Child health,30
+2026-11-23,Immunisation,16
+2026-11-24,Outpatient,33
+2026-11-24,Laboratory,31
+2026-11-24,Maternal health,15
+2026-11-24,Child health,10
+2026-11-24,Immunisation,20
+2026-11-25,Outpatient,26
+2026-11-25,Laboratory,15
+2026-11-25,Maternal health,8
+2026-11-25,Child health,28
+2026-11-25,Immunisation,10
+2026-11-26,Outpatient,45
+2026-11-26,Laboratory,36
+2026-11-26,Maternal health,21
+2026-11-26,Child health,17
+2026-11-26,Immunisation,19
+2026-11-27,Outpatient,50
+2026-11-27,Laboratory,14
+2026-11-27,Maternal health,18
+2026-11-27,Child health,23
+2026-11-27,Immunisation,10
+2026-11-28,Outpatient,48
+2026-11-28,Laboratory,21
+2026-11-28,Maternal health,10
+2026-11-28,Child health,32
+2026-11-28,Immunisation,11
+2026-11-29,Outpatient,33
+2026-11-29,Laboratory,36
+2026-11-29,Maternal health,16
+2026-11-29,Child health,25
+2026-11-29,Immunisation,16
+2026-11-30,Outpatient,49
+2026-11-30,Laboratory,14
+2026-11-30,Maternal health,9
+2026-11-30,Child health,29
+2026-11-30,Immunisation,10
+2026-12-01,Outpatient,25
+2026-12-01,Laboratory,13
+2026-12-01,Maternal health,14
+2026-12-01,Child health,31
+2026-12-01,Immunisation,15
+2026-12-02,Outpatient,49
+2026-12-02,Laboratory,19
+2026-12-02,Maternal health,11
+2026-12-02,Child health,22
+2026-12-02,Immunisation,15
+2026-12-03,Outpatient,37
+2026-12-03,Laboratory,42
+2026-12-03,Maternal health,12
+2026-12-03,Child health,17
+2026-12-03,Immunisation,19
+2026-12-04,Outpatient,28
+2026-12-04,Laboratory,26
+2026-12-04,Maternal health,8
+2026-12-04,Child health,10
+2026-12-04,Immunisation,19
+2026-12-05,Outpatient,41
+2026-12-05,Laboratory,12
+2026-12-05,Maternal health,10
+2026-12-05,Child health,14
+2026-12-05,Immunisation,16
+2026-12-06,Outpatient,30
+2026-12-06,Laboratory,35
+2026-12-06,Maternal health,11
+2026-12-06,Child health,26
+2026-12-06,Immunisation,12
+2026-12-07,Outpatient,68
+2026-12-07,Laboratory,39
+2026-12-07,Maternal health,18
+2026-12-07,Child health,34
+2026-12-07,Immunisation,7
+2026-12-08,Outpatient,44
+2026-12-08,Laboratory,30
+2026-12-08,Maternal health,13
+2026-12-08,Child health,17
+2026-12-08,Immunisation,7
+2026-12-09,Outpatient,31
+2026-12-09,Laboratory,17
+2026-12-09,Maternal health,8
+2026-12-09,Child health,10
+2026-12-09,Immunisation,12

@@ -1,0 +1,74 @@
+[
+  {
+    "question": "How many strategic objectives does the Digital Health Roadmap identify?",
+    "options": [
+      "4",
+      "7",
+      "14"
+    ],
+    "answer": 1,
+    "doc": "roadmap",
+    "page": 11,
+    "explanation": "The executive summary identifies seven strategic objectives."
+  },
+  {
+    "question": "Which information system is named in section 3.5.1 of the Digital Health Roadmap?",
+    "options": [
+      "District Health Management Information System",
+      "Digital Hospital Inventory Service",
+      "Daily Health Indicator Summary"
+    ],
+    "answer": 0,
+    "doc": "roadmap",
+    "page": 5,
+    "explanation": "The table of contents names District Health Management Information System in section 3.5.1."
+  },
+  {
+    "question": "Which organisations published the primary health care operational framework?",
+    "options": [
+      "WHO and UNICEF",
+      "World Bank only",
+      "Ministry of Education"
+    ],
+    "answer": 0,
+    "doc": "primary",
+    "page": 4,
+    "explanation": "The publication is a joint WHO and UNICEF report."
+  },
+  {
+    "question": "What year is the supplied malaria guideline edition?",
+    "options": [
+      "2026",
+      "2015",
+      "2024"
+    ],
+    "answer": 1,
+    "doc": "malaria",
+    "page": 3,
+    "explanation": "The supplied third edition was published in 2015; it is a historical reference."
+  },
+  {
+    "question": "Who is the hospital care for children pocket book intended for?",
+    "options": [
+      "Accountants only",
+      "Doctors, nurses and other health workers",
+      "Software vendors"
+    ],
+    "answer": 1,
+    "doc": "children",
+    "page": 1,
+    "explanation": "The cover describes its audience as health workers at first-level referral hospitals."
+  },
+  {
+    "question": "What does EHR mean?",
+    "options": [
+      "Electronic Health Records",
+      "Essential Hospital Rooms",
+      "Emergency Health Review"
+    ],
+    "answer": 0,
+    "doc": "roadmap",
+    "page": 9,
+    "explanation": "EHR is listed as Electronic Health Records Systems."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "roadmap",
+    "title": "National Digital Health Roadmap 2024\u20132026",
+    "publisher": "Ministry of Health, Sierra Leone",
+    "year": "2024\u20132026",
+    "category": "Digital health",
+    "pages": 98,
+    "historical": false,
+    "official_url": "https://mohs.gov.sl/download/68/digital-health/18150/sierral-leone-digital-health-roadmap-2024-2026-2.pdf"
+  },
+  {
+    "id": "primary",
+    "title": "Operational Framework for Primary Health Care",
+    "publisher": "WHO & UNICEF",
+    "year": "2020",
+    "category": "Facility operations",
+    "pages": 132,
+    "historical": false,
+    "official_url": "https://www.who.int/publications-detail-redirect/9789240017832"
+  },
+  {
+    "id": "malaria",
+    "title": "Guidelines for the Treatment of Malaria, Third Edition",
+    "publisher": "WHO",
+    "year": "2015",
+    "category": "Malaria reference",
+    "pages": 317,
+    "historical": true,
+    "official_url": "https://tdr.who.int/home/our-work/global-engagement/9789241549127"
+  },
+  {
+    "id": "children",
+    "title": "Pocket Book of Hospital Care for Children, Second Edition",
+    "publisher": "WHO",
+    "year": "2013",
+    "category": "Child health reference",
+    "pages": 438,
+    "historical": true,
+    "official_url": "https://www.who.int/publications/i/item/978-92-4-154837-3"
+  },
+  {
+    "id": "hospital",
+    "title": "CareNexus Hospital Information Guide",
+    "publisher": "CareNexus (lecturer-supplied)",
+    "year": "Undated",
+    "category": "Hospital information",
+    "pages": 39,
+    "historical": false,
+    "official_url": "/api/public/guide"
+  }
+]

@@ -13,11 +13,40 @@ def init():
  with db() as c:
   c.executescript('''CREATE TABLE IF NOT EXISTS users(id INTEGER PRIMARY KEY,email TEXT UNIQUE,name TEXT,role TEXT,password TEXT);CREATE TABLE IF NOT EXISTS sessions(token TEXT PRIMARY KEY,user_id INTEGER,expires INTEGER);CREATE TABLE IF NOT EXISTS events(id INTEGER PRIMARY KEY,user_id INTEGER,title TEXT,date TEXT,time TEXT,kind TEXT,notes TEXT);CREATE TABLE IF NOT EXISTS chats(id INTEGER PRIMARY KEY,user_id INTEGER,thread TEXT,question TEXT,response TEXT,created TEXT,saved INTEGER DEFAULT 0);CREATE TABLE IF NOT EXISTS tasks(id INTEGER PRIMARY KEY,user_id INTEGER,title TEXT,done INTEGER DEFAULT 0);CREATE TABLE IF NOT EXISTS feedback(id INTEGER PRIMARY KEY,user_id INTEGER,rating INTEGER,comment TEXT);CREATE TABLE IF NOT EXISTS readiness(user_id INTEGER,item TEXT,checked INTEGER,PRIMARY KEY(user_id,item));''')
   if 'scope' not in [x['name'] for x in c.execute('PRAGMA table_info(events)')]:c.execute("ALTER TABLE events ADD COLUMN scope TEXT NOT NULL DEFAULT 'personal'")
-  if os.getenv('DEMO_MODE','true').lower()=='true':
-   for name,role in [('Amara','admin'),('Mariama','worker'),('Aminata','operations')]:
-    c.execute('INSERT OR IGNORE INTO users(email,name,role,password) VALUES(?,?,?,?)',(role+'@carenexus.demo',name,role,password(os.getenv('DEMO_PASSWORD','CareDemo2026!'))))
-  if os.getenv('ADMIN_PASSWORD'):
-   c.execute('INSERT OR IGNORE INTO users(email,name,role,password) VALUES(?,?,?,?)',(os.getenv('ADMIN_EMAIL','admin@carenexus.local'),'Administrator','admin',password(os.environ['ADMIN_PASSWORD'])))
+  staff_accounts = [
+    ('Victoria', 'admin', 'ADMIN_PASSWORD'),
+    ('Sylvia', 'operations', 'OPERATIONS_PASSWORD'),
+    ('Precious', 'worker', 'HEALTH_WORKER_PASSWORD')
+  ]
+
+  for name, role, password_key in staff_accounts:
+    staff_password = os.getenv(password_key)
+
+    if not staff_password:
+      raise RuntimeError(f'{password_key} is not configured')
+
+    email = role + '@carenexus.demo'
+
+    existing = c.execute(
+      'SELECT id, password FROM users WHERE email=?',
+      (email,)
+    ).fetchone()
+
+    if existing:
+      c.execute(
+        'UPDATE users SET name=?, role=?, password=? WHERE email=?',
+        (name, role, password(staff_password), email)
+      )
+      c.execute(
+        'DELETE FROM sessions WHERE user_id=?',
+        (existing['id'],)
+      )
+    else:
+      c.execute(
+        'INSERT INTO users(email,name,role,password) VALUES(?,?,?,?)',
+        (email, name, role, password(staff_password))
+      )
+
 def login(email,p):
  with db() as c:
   u=c.execute('SELECT * FROM users WHERE email=?',(email.lower(),)).fetchone()

@@ -8,7 +8,12 @@ let authBusy=false;
 const roleLabels={admin:'Administrator',operations:'Operations Officer',worker:'Health Worker'};
 function loginPanel(){ $('loginForm').reset();$('loginError').textContent='';$('loginDialog').showModal() }
 async function signIn(email,password,expectedRole){if(authBusy)return;authBusy=true;try{const account=await api('/api/login','POST',{email,password});const session=await api('/api/me');if(session.id!==account.id||session.email!==account.email||(expectedRole&&session.role!==expectedRole)){await api('/api/logout','POST');throw Error('Account switch could not be verified. Please sign in again.')}me=session;thread=crypto.randomUUID?crypto.randomUUID():Date.now().toString();$('loginDialog').close();await enter()}catch(e){$('loginError').textContent=e.message;if(!$('loginDialog').open)$('loginDialog').showModal()}finally{authBusy=false}}
-function demo(role){return signIn(role+'@carenexus.demo','CareDemo2026!',role)}
+function demo(role) {
+    const form = document.getElementById('loginForm');
+    form.elements.namedItem('email').value = role + '@carenexus.demo';
+    form.elements.namedItem('password').value = '';
+    form.elements.namedItem('password').focus();
+}
 $('loginForm').onsubmit=e=>{e.preventDefault();const f=e.currentTarget;return signIn(f.elements.namedItem('email').value.trim(),f.elements.namedItem('password').value)};
 async function logout(){if(authBusy)return;authBusy=true;try{await api('/api/logout','POST');me=null;location.replace('/?signedout='+Date.now())}catch(e){toast('Sign out failed: '+e.message)}finally{authBusy=false}}
 const menus=[['WORKSPACE',[['overview','⌂','Overview'],['chat','✧','AI assistant'],['calendar','▦','My calendar'],['tasks','✓','My tasks'],['saved','♡','Saved knowledge']]],['KNOWLEDGE',[['library','▤','Reference library'],['learning','◇','Learning centre']]],['FACILITY OPERATIONS',[['attendance','▥','Attendance','ops'],['inventory','▣','Inventory'],['services','◷','Service schedules'],['referrals','↗','Referral directory'],['alerts','♧','Operational alerts'],['readiness','◉','Readiness checklist'],['reports','▧','Reports & handover','ops']]],['SYSTEM',[['data','⇧','Data management','ops'],['evaluation','⚗','AI evaluation','admin'],['users','♙','Staff accounts','admin'],['settings','⚙','Settings & feedback']]]];

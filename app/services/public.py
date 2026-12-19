@@ -447,3 +447,17 @@ If the evidence is insufficient, return:
         sources=sources[:3],
         method=method
     )
+
+# CareNexus V2: preserve the original hospital-only route.
+_hospital_answer_v1 = answer
+
+def answer(q, history=None):
+    from app.services.health_companion import answer as health_answer
+    result = health_answer(q, history)
+    if result is not None:
+        return result
+    from app.services.workspace_v2 import publication_answer
+    published = publication_answer(q)
+    if published is not None:
+        return published
+    return _hospital_answer_v1(q, history)

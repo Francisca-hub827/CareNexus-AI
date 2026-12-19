@@ -5,7 +5,7 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse,StreamingResponse,RedirectResponse
 from app.config import ROOT,DATA,STORAGE,KEY,EMBEDDINGS
 from app.schemas import PublicChat,Login,Chat,ChatResponse,Event,Task,Feedback,UserCreate
-from app.services import db,ai
+from app.services import db,ai,workspace_v2
 from app.tools import operations as op
 from app.rag.retrieval import CATALOG,DOCS,CHUNKS,search,evidence
 from app.services.guardrails import check
@@ -13,7 +13,7 @@ from app.services.intent import normalize
 from contextlib import asynccontextmanager
 @asynccontextmanager
 async def life(app):
- db.init();yield
+ db.init();workspace_v2.init_v2();yield
 app=FastAPI(title='CareNexus | Health intelligence',version='2.0',lifespan=life)
 @app.middleware('http')
 async def security(request,call_next):
@@ -94,7 +94,8 @@ def chat(p:Chat,u=Depends(user)):
   saved=json.loads(row['response'])
   if saved.get('status') in ('ok','reference_only'):
    history.append({'question':row['question'][:1500],'answer':saved.get('answer','')[:1800]})
- r=ai.answer(p.question,p.document,u,history)
+ r=workspace_v2.publication_answer(p.question,public=False) if not p.document and not check(p.question,scope=False) else None
+ if r is None:r=ai.answer(p.question,p.document,u,history)
  # Don't store rejected requests that could contain private health information.
  if r['status'] not in ('blocked','clinical_restriction','out_of_scope'):
   with db.db() as c:
@@ -134,7 +135,7 @@ def events(u=Depends(user)):
  with db.db() as c:return [dict(x) for x in c.execute("SELECT * FROM events WHERE user_id=? OR scope='facility' ORDER BY date,time",(u['id'],))]
 @app.post('/api/events')
 def event(p:Event,u=Depends(user)):
- if p.scope=='facility' and u['role']!='admin':raise HTTPException(403,'Only administrators can publish facility events')
+ if p.scope=='facility' and u['role'] not in ('admin','operations'):raise HTTPException(403,'Only administrators and operations staff can publish facility events')
  if re.search(r'patient|diagnos|prescri',p.title+' '+p.notes,re.I):raise HTTPException(422,'Administrative events only; no patient information')
  with db.db() as c:c.execute('INSERT INTO events(user_id,title,date,time,kind,notes,scope) VALUES(?,?,?,?,?,?,?)',(u['id'],p.title,str(p.date),p.time.strftime('%H:%M'),p.kind,p.notes,p.scope))
  return {'ok':True}
@@ -233,3 +234,5 @@ def public_chat(p:PublicChat,req:Request):
   if len(a)>=20:raise HTTPException(429,'Hourly public AI limit reached.')
   a.append(now)
  return answer(p.question,[{"question":p.previous_question}] if p.previous_question else [])
+
+workspace_v2.register(app,user,admin,ops)
